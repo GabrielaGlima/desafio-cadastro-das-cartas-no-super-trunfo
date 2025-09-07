@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    // Definição das variáveis da cidade
     int codigo;
     char nome[50];
     long populacao;
@@ -9,13 +8,12 @@ int main() {
     float pib;
     int pontos_turisticos;
 
-    // Cadastro da cidade
+
     printf("Cadastro de uma cidade:\n");
 
     printf("Digite o codigo da cidade: ");
     scanf("%d", &codigo);
 
-    // Para ler strings com espaços
     printf("Digite o nome da cidade: ");
     scanf(" %[^\n]", nome);
 
@@ -30,8 +28,7 @@ int main() {
 
     printf("Digite o numero de pontos turisticos: ");
     scanf("%d", &pontos_turisticos);
-
-    // Exibição dos dados cadastrados
+    
     printf("\n--- Dados da Cidade ---\n");
     printf("Codigo: %d\n", codigo);
     printf("Nome: %s\n", nome);
